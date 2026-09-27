@@ -6,8 +6,15 @@
     <description>Recent content in Blog on Jason Eckert&#39;s Website and Blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 01 Oct 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://jasoneckert.github.io/categories/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Microsoft Keeps Trying to Name the Future</title>
+      <link>https://jasoneckert.github.io/myblog/copilot-pc-dead/</link>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://jasoneckert.github.io/myblog/copilot-pc-dead/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;copilot-plus-pc.png#center&#34; alt=&#34;Copilot+ PC Ad&#34; title=&#34;Copilot+ PC Ad&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Last week, Microsoft quietly retired the phrase “Copilot+ PC” and it&amp;rsquo;s been making headlines around the tech scene. Shortly after Copilot+ PCs hit the market 2 years ago, I got my hands on one and wrote a &lt;a href=&#34;../windows-on-arm/&#34;&gt;blog post&lt;/a&gt; about it.&lt;/p&gt;&#xA;&lt;p&gt;However, that blog post mainly focused on the the fact that the first Copilot+ PCs were ARM-based and lightning fast, rather than on the broader Copilot+ PC requirements. And the only interesting requirement of a Copilot+ PC was that it have a Neural Processing Unit (NPU) of at least 40 trillion operations per second (TOPS) to run local AI models that would perform useful on-device functions in Windows 11 like Microsoft Recall (which had a rather troubled launch). More intense tasks, of course, would still leverage cloud AI models.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The Terminal Before the Terminal</title>
       <link>https://jasoneckert.github.io/myblog/teletype/</link>
