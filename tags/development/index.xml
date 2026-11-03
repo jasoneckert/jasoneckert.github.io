@@ -6,8 +6,15 @@
     <description>Recent content in Development on Jason Eckert&#39;s Website and Blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 19 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 02 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://jasoneckert.github.io/tags/development/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>So, How Much RAM Do You Actually Need?</title>
+      <link>https://jasoneckert.github.io/myblog/ram/</link>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://jasoneckert.github.io/myblog/ram/</guid>
+      <description>&lt;p&gt;OpenAI CEO Sam Altman thinks it&amp;rsquo;s &lt;a href=&#34;https://www.tomshardware.com/tech-industry/data-centers/openai-ceo-says-its-quite-terrible-for-your-pc-to-have-ram-sam-altman-says-data-centers-offer-better-utilization&#34;&gt;quite terrible&lt;/a&gt; for people to have RAM in their computers rather than in a data centre, as the scarcity of memory caused by the AI boom continues to drive up costs. This has led to plenty of memes, parodies, and humour, including:&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;memes.jpg#center&#34; alt=&#34;Sam Altman RAM humour&#34; title=&#34;Sam Altman RAM humour&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Of course, I&amp;rsquo;m probably one of those that Altman seems to be targeting. After all, both my Mac Studio and Dell Pro Max GB10 have 128GB of RAM. Heck, even my laptop has 64GB. And with the tasks I perform, I often max out the RAM usage on all of those systems (especially the Dell Pro Max GB10, where I&amp;rsquo;ve had to do a great deal of optimization to ensure my data science workflow runs adequately in 128GB of RAM).&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A Brief History of Computing</title>
       <link>https://jasoneckert.github.io/myblog/a-brief-history-of-computing/</link>
